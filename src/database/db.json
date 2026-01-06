@@ -1,0 +1,34 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "title": "Shipping Record System",
+      "content": "The shipping record system details",
+      "complete": true
+    },
+    {
+      "id": "2",
+      "title": "Zoom Meeting Application",
+      "content": "TZoom Meeting Application details",
+      "complete": false
+    },
+    {
+      "id": "3",
+      "title": "Student Result System",
+      "content": "Student Result System details",
+      "complete": true
+    },
+    {
+      "id": "5",
+      "title": "Social Media",
+      "content": "Social Media details",
+      "complete": false
+    },
+    {
+      "id": "a1f3",
+      "title": "Project Planner",
+      "content": "Project Planner details",
+      "complete": true
+    }
+  ]
+}

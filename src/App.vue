@@ -1,12 +1,24 @@
 <template>
   <nav>
-    <router-link to="/">Home</router-link> |
-    <router-link to="/about">About</router-link>
+    <router-link to="/">Projects</router-link> |
+    <router-link to="/projects/new">Create</router-link>
   </nav>
   <router-view/>
 </template>
 
+<script>
+
+
+export default{
+  components: {
+    
+  }
+}
+</script>
 <style>
+body{
+  background: #efeded;
+}
 #app {
   font-family: Avenir, Helvetica, Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
@@ -22,6 +34,7 @@ nav {
 nav a {
   font-weight: bold;
   color: #2c3e50;
+  text-decoration: none;
 }
 
 nav a.router-link-exact-active {
